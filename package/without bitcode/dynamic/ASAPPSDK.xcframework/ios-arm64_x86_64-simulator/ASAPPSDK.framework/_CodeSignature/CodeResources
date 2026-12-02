@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		nzlY6MCGxaDd3ITKUzWWDZERGak=
+		HlraZrBmjp38puP9DwG56Q4V98E=
 		</data>
 		<key>FileUploadProgressView.nib</key>
 		<data>
@@ -14,7 +14,7 @@
 		</data>
 		<key>Headers/ASAPPSDK-Swift.h</key>
 		<data>
-		9CSC3bSs/iTVepjsIVN2ijw2iOE=
+		16T8K43LQPnzoQlaZ7uuM7cSjPU=
 		</data>
 		<key>Headers/ASAPPSDK.h</key>
 		<data>
@@ -26,59 +26,59 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		G/LhFdPL0/oZRDHdaGVLuOeQ0q0=
+		vc5JzRUj79skgHn2RtB8ibK7CvQ=
 		</data>
 		<key>Modules/ASAPPSDK.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		54kClwI+V+4KCx2OlCQ26yyVVVc=
+		hWS8UdsJhmkE6lo3j1oeYZL3kWo=
 		</data>
 		<key>Modules/ASAPPSDK.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		QtiaYfk74ERRID4N2zoghEPBeJs=
+		ToBMl24ZXIDTwr83Tu+CA1c6ris=
 		</data>
 		<key>Modules/ASAPPSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		Lr6ehvlcmOqwhR2eMFuoY5rvgeA=
+		BVkNWeImureIPJxspPskgN9jfKg=
 		</data>
 		<key>Modules/ASAPPSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		21e723MpE+4m1jiv1T2ogkBmI8A=
+		+1HCFTsnqCPD9PXizB83zqJja3w=
 		</data>
 		<key>Modules/ASAPPSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		5xw9wkYKXmr8F6mlRz7GM7HKjAE=
+		6DK40er+0wzwgyitubIPblxKIHg=
 		</data>
 		<key>Modules/ASAPPSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		21e723MpE+4m1jiv1T2ogkBmI8A=
+		+1HCFTsnqCPD9PXizB83zqJja3w=
 		</data>
 		<key>Modules/ASAPPSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		oiXIkVM1gw7cfaRBWU9QV4XYuZY=
+		QuiDXjqnH4y632TuKizLIDzvpbw=
 		</data>
 		<key>Modules/ASAPPSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		Lr6ehvlcmOqwhR2eMFuoY5rvgeA=
+		BVkNWeImureIPJxspPskgN9jfKg=
 		</data>
 		<key>Modules/ASAPPSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		MAmtE9ExYuXsilyF/sk81tk2yVA=
+		sVtwmJ/BThOFpsqXukguF35mhto=
 		</data>
 		<key>Modules/ASAPPSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		4HshF1B1uK9N7XlV6NEHRsOei7s=
+		fo1hF9XCoZ648RdKvRuuglw/leY=
 		</data>
 		<key>Modules/ASAPPSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		MAmtE9ExYuXsilyF/sk81tk2yVA=
+		sVtwmJ/BThOFpsqXukguF35mhto=
 		</data>
 		<key>Modules/ASAPPSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		C7nTcs1pgBiSXZSFhdqbczsxJ7I=
+		X35jNQ53HjTeFFRmxKZk04CagGQ=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		oQinZYyNYCq9eYRAUd/9D4Fsi6g=
+		YsROvh58/MIsOjotm8PkXygIiYc=
 		</data>
 		<key>PrivacyInfo.xcprivacy</key>
 		<data>
@@ -706,7 +706,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			1cowZ34BvgOjh27GG/J+PyUDlMAM87me/vHNOkDhKok=
+			Z3dB9wxayxApVvJnQabpuEWrvRkO+x3kRVxxkUHy4CI=
 			</data>
 		</dict>
 		<key>FileUploadProgressView.nib</key>
@@ -720,7 +720,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			LoSjNkR+xEyFKwNIjxVxgxIMKL89wgT6WilMT7n6438=
+			MUuHRPt9sHAnN2M3P++fTWncNlb+48hXq/TG5dGU3A8=
 			</data>
 		</dict>
 		<key>Headers/ASAPPSDK.h</key>
@@ -741,91 +741,91 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Man7CBpa9foA051hvk785fZhWPp0jZIVdg2+307MbZc=
+			AScHLdI/YiRgmRK/qEV9v5zntonGfS1lLuVok9/LXP8=
 			</data>
 		</dict>
 		<key>Modules/ASAPPSDK.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			w5PykTEQI304RJT+grlrc5/wY+eGzEZ9579r+1nnvrc=
+			Jru+ImUbbIHh2Ms6Ire8CQcUq1AYGumlxqIv5il2Jq8=
 			</data>
 		</dict>
 		<key>Modules/ASAPPSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			cG4gTCbakuqxVklRMgw3clsM26AsF9ckdFyikUQ9gVY=
+			u+kfUJa+eBenQiZdN57XrRN5BfHSAKQca0N/z65ORiQ=
 			</data>
 		</dict>
 		<key>Modules/ASAPPSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KKMWPHVjdrJ25w+TMVufjRpQIarBDOja4DHClso7bTA=
+			OLMTC8/15a5+MoSrXrmYIeSGvgj7KkKce87uhccIPjA=
 			</data>
 		</dict>
 		<key>Modules/ASAPPSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			a0Tj9q1uR5RTf6+uRIOPOyobZS+6/+ESaOMuwlMH1LE=
+			rpBhOu0+u4fw6ZE2f9MoPaQIeiHErILwabiHqEBcxN8=
 			</data>
 		</dict>
 		<key>Modules/ASAPPSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KKMWPHVjdrJ25w+TMVufjRpQIarBDOja4DHClso7bTA=
+			OLMTC8/15a5+MoSrXrmYIeSGvgj7KkKce87uhccIPjA=
 			</data>
 		</dict>
 		<key>Modules/ASAPPSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			SUt8tfTmOrpwnS0yZlo3zDDNSM+kcQw59SRBkSDYMvE=
+			2NjXK3raxVV+aDyG4YA92d3+YEytaqQQF9WPXL1miDI=
 			</data>
 		</dict>
 		<key>Modules/ASAPPSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			cG4gTCbakuqxVklRMgw3clsM26AsF9ckdFyikUQ9gVY=
+			u+kfUJa+eBenQiZdN57XrRN5BfHSAKQca0N/z65ORiQ=
 			</data>
 		</dict>
 		<key>Modules/ASAPPSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			IW/r0P3gpvgC+X/7acBcx0/14Ykn0aakFsfvzx4+fk8=
+			qb0ras+Pn4DuZBETcYjoNPMPzOeVIX7r8sgEd/fyWtA=
 			</data>
 		</dict>
 		<key>Modules/ASAPPSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			m2h0scplI5qrwe5arNt7QKxkxPTqSuoOOospohNUpqA=
+			DMbnxSIumOjWIvFnG16iq9ljH0vl9kHjHx3IcZ37taE=
 			</data>
 		</dict>
 		<key>Modules/ASAPPSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			IW/r0P3gpvgC+X/7acBcx0/14Ykn0aakFsfvzx4+fk8=
+			qb0ras+Pn4DuZBETcYjoNPMPzOeVIX7r8sgEd/fyWtA=
 			</data>
 		</dict>
 		<key>Modules/ASAPPSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			JcKeW5rfaP6FlzChK3TFD0bdFJqYfUqBEqzKizGhqk4=
+			bwbVJyJVBruoMdORkwHDgSUOlQi85y680/Fj+8YjMHs=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+lik9apRzrN1QI4uOXsiRiXTqWqIX1gWD+8ZPPMZrdw=
+			N6HWwR0zxL5ZUT5QGE8+/hvwfCcMmj4Ih76MHqfDaN8=
 			</data>
 		</dict>
 		<key>PrivacyInfo.xcprivacy</key>
